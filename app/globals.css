@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --rose: #C9A0A8;
+  --rose-light: #E8C5CA;
+  --gold: #D4AF37;
+  --dark: #1A1A1A;
+  --bg: #FDFAF8;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #FDFAF8;
+  color: #1A1A1A;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: #C9A0A8; color: white; }
